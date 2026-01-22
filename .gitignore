@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Данные (если большие)
+# data/raw_dataset.csv
+# data/dataset_processed.csv
+
+# Модели (если большие)
+# models/*.pt
+# models/*.pth
+
+# Временные файлы
+temp*
+test*
+*.tmp
+
+# Data and models (excluded from git)
+data/
+models/
+
+# Mac OS files
+.DS_Store
